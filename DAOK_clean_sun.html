@@ -1,0 +1,2492 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_ca5a44e867066322e6a1f9a346d6c694 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_ca5a44e867066322e6a1f9a346d6c694" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_ca5a44e867066322e6a1f9a346d6c694 = L.map(
+                "map_ca5a44e867066322e6a1f9a346d6c694",
+                {
+                    center: [39.51110505158513, 22.3244663370375],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 7,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_ca5a44e867066322e6a1f9a346d6c694);
+
+            
+
+        
+    
+            var tile_layer_e3c3231ecbfd87e0e063c4ca3f41fd65 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_e3c3231ecbfd87e0e063c4ca3f41fd65.addTo(map_ca5a44e867066322e6a1f9a346d6c694);
+        
+    
+            var marker_cluster_0e6ecad106f2d545ca93b5317e18bec8 = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_3072f9f96f71debf490fc9fb52b61f65 = L.circleMarker(
+                [39.363939411682, 21.9376681533923],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 12.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_7328943e9041fe4dc7e8a3fe4700a3f2 = L.circleMarker(
+                [39.363939411682, 21.9376681533923],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_efc8770b9991b23838f8c5f2b977c301 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1d23af0609eeaff4d52624269c7661c8 = $(`<div id="html_1d23af0609eeaff4d52624269c7661c8" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Π.Ε. Καρδίτσας, με έδρα την Καρδίτσα και τοπική αρμοδιότητα στην Π.Ε. Καρδίτσας. </b><br>     🏢 Τμήμα Προστασίας Φυτών, Ποιοτικού και Φυτοϋγειονομικού Ελέγχου<br>     👥 2 υπάλληλοι     <hr>     • Κουκουρίκος Στέφανος Προϊστάμενος Τμήμ. 2441355244<br>•  Κουσιάς Παύλος 2441355243<br></div></div>`)[0];
+                popup_efc8770b9991b23838f8c5f2b977c301.setContent(html_1d23af0609eeaff4d52624269c7661c8);
+            
+        
+
+        circle_marker_7328943e9041fe4dc7e8a3fe4700a3f2.bindPopup(popup_efc8770b9991b23838f8c5f2b977c301)
+        ;
+
+        
+    
+    
+            var circle_marker_040c0dbb08e863b83581e2b376457059 = L.circleMarker(
+                [39.363939411682, 21.9376681533923],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 15.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_27d9e45d05855693696cdca697141cf3 = L.circleMarker(
+                [39.363939411682, 21.9376681533923],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_373192adf55927948eb259b977dc5666 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_80a1b288b47483799cbf5d27d337aa83 = $(`<div id="html_80a1b288b47483799cbf5d27d337aa83" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Π.Ε. Καρδίτσας, με έδρα την Καρδίτσα και τοπική αρμοδιότητα στην Π.Ε. Καρδίτσας. </b><br>     🏢 Τμήμα Φυτικής Παραγωγής<br>     👥 4 υπάλληλοι     <hr>     • Καμινιώτης Παναγιώτης Προϊστάμενος Τμήμ. 2441355215<br>•  Αμπατζίδου Ελένη 2441355220<br>•  Καλόγηρος Δημήτριος 2441355222<br>•  Τζώρτζη Παρασκευή 2441355212<br></div></div>`)[0];
+                popup_373192adf55927948eb259b977dc5666.setContent(html_80a1b288b47483799cbf5d27d337aa83);
+            
+        
+
+        circle_marker_27d9e45d05855693696cdca697141cf3.bindPopup(popup_373192adf55927948eb259b977dc5666)
+        ;
+
+        
+    
+    
+            var circle_marker_c427dd1e823fd3fad8c480b6fde0f7dc = L.circleMarker(
+                [39.363939411682, 21.9376681533923],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 13.5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_0c3d3a9e05e25029c641cc43d6923bba = L.circleMarker(
+                [39.363939411682, 21.9376681533923],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_bad2c90a094a76e091dbd73861919319 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bef0919bc891888732cccca69b65f3a3 = $(`<div id="html_bef0919bc891888732cccca69b65f3a3" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Π.Ε. Καρδίτσας, με έδρα την Καρδίτσα και τοπική αρμοδιότητα στην Π.Ε. Καρδίτσας. </b><br>     🏢 Τμήμα Ζωικής Παραγωγής <br>     👥 3 υπάλληλοι     <hr>     •  Καριώτου Ευαγγελία Προϊστάμενος Τμήμ. 2441355210<br>•  Κρανής Μιλτιάδης 2441355230<br>•  Χόντος Κωνσταντίνος 2441355248<br></div></div>`)[0];
+                popup_bad2c90a094a76e091dbd73861919319.setContent(html_bef0919bc891888732cccca69b65f3a3);
+            
+        
+
+        circle_marker_0c3d3a9e05e25029c641cc43d6923bba.bindPopup(popup_bad2c90a094a76e091dbd73861919319)
+        ;
+
+        
+    
+    
+            var circle_marker_4fc099a1e344ce88a473c87b328f664d = L.circleMarker(
+                [39.363939411682, 21.9376681533923],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 10.5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_9409d6d7640372d2ae851432ee81be1d = L.circleMarker(
+                [39.363939411682, 21.9376681533923],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_9f796f7fa7a7496216a445f906684c9e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c0c2eca14ae2f3861650c44cbb0ca0ad = $(`<div id="html_c0c2eca14ae2f3861650c44cbb0ca0ad" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Π.Ε. Καρδίτσας, με έδρα την Καρδίτσα και τοπική αρμοδιότητα στην Π.Ε. Καρδίτσας. </b><br>     🏢 Τμήμα Αλιείας<br>     👥 1 υπάλληλοι     <hr>     • Κοτρώτσιος Ιωάννης Προϊστάμενος Τμήμ. 2441355222<br></div></div>`)[0];
+                popup_9f796f7fa7a7496216a445f906684c9e.setContent(html_c0c2eca14ae2f3861650c44cbb0ca0ad);
+            
+        
+
+        circle_marker_9409d6d7640372d2ae851432ee81be1d.bindPopup(popup_9f796f7fa7a7496216a445f906684c9e)
+        ;
+
+        
+    
+    
+            var circle_marker_85cfa3def7a5d7df6361061c67fe1a11 = L.circleMarker(
+                [39.363939411682, 21.9376681533923],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 13.5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_4db0d81e0e6f0bb4ea678e875f2b6242 = L.circleMarker(
+                [39.363939411682, 21.9376681533923],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_b6a325e9765f3255e3c722fae4dd65ac = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_becc438ca110b122f4cdb946ba503c18 = $(`<div id="html_becc438ca110b122f4cdb946ba503c18" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Π.Ε. Καρδίτσας, με έδρα την Καρδίτσα και τοπική αρμοδιότητα στην Π.Ε. Καρδίτσας. </b><br>     🏢 Τμήμα Γεωργικών Μηχανημάτων και Αγροτικού Εξηλεκτρισμού<br>     👥 3 υπάλληλοι     <hr>     • Φασιανού Παρασκευή Προϊστάμενος Δ/νσης 2441355202<br>•  Πιτσογιάννη Ουρανία 2441355238<br>•  Τζουβάρα Παυλίνα 2441355245<br></div></div>`)[0];
+                popup_b6a325e9765f3255e3c722fae4dd65ac.setContent(html_becc438ca110b122f4cdb946ba503c18);
+            
+        
+
+        circle_marker_4db0d81e0e6f0bb4ea678e875f2b6242.bindPopup(popup_b6a325e9765f3255e3c722fae4dd65ac)
+        ;
+
+        
+    
+    
+            var circle_marker_1262d1cb431ffc634c584094d37f2dab = L.circleMarker(
+                [39.363939411682, 21.9376681533923],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 12.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_bfb77d6a4d79c1918a6c1c8d7adaf350 = L.circleMarker(
+                [39.363939411682, 21.9376681533923],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_d952a3b7e96880276c807ba7e93ef838 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4739d0a6092bd0e3a93c11b7ebb23a7a = $(`<div id="html_4739d0a6092bd0e3a93c11b7ebb23a7a" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Π.Ε. Καρδίτσας, με έδρα την Καρδίτσα και τοπική αρμοδιότητα στην Π.Ε. Καρδίτσας. </b><br>     🏢 Τμήμα Διοικητικής και Γραμματειακής Υποστήριξης <br>     👥 2 υπάλληλοι     <hr>     • Γκανάτσιος Νικόλαος Γραμματεία 2441355231<br>•  Καλύβα Μαρία Προϊστάμενος Τμήμ. 2441355225<br></div></div>`)[0];
+                popup_d952a3b7e96880276c807ba7e93ef838.setContent(html_4739d0a6092bd0e3a93c11b7ebb23a7a);
+            
+        
+
+        circle_marker_bfb77d6a4d79c1918a6c1c8d7adaf350.bindPopup(popup_d952a3b7e96880276c807ba7e93ef838)
+        ;
+
+        
+    
+    
+            var circle_marker_fe46ff53d83de080cbea94affb98de7c = L.circleMarker(
+                [39.3660991921777, 22.9509096868831],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 15.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_4de90aa48b4de8898ba99826fbb3d7c6 = L.circleMarker(
+                [39.3660991921777, 22.9509096868831],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_f94a7a193dba01d2acadbdd04576be0b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ad83f571aabe445e59a558811c9ca8d1 = $(`<div id="html_ad83f571aabe445e59a558811c9ca8d1" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Π.Ε. Μαγνησίας &Π.Ε. Σποράδων, με έδρα τον Βόλο & τοπική αρμοδιότητα στην Π.Ε. Μαγνησίας&Σποράδων. </b><br>     🏢 Τμήμα Προστασίας Φυτών, Ποιοτικού και Φυτοϋγειονομικού Ελέγχου<br>     👥 4 υπάλληλοι     <hr>     • Τζώρτζη Αλεξάνδρα Προϊστάμενος Τμήμ. 2421352493<br>•  Γεωργατζή Δήμητρα 2421352494<br>•  Δημητριάδου Μαρία 2421352444<br>•  Σιμσιρής Βασίλειος 2421352660<br></div></div>`)[0];
+                popup_f94a7a193dba01d2acadbdd04576be0b.setContent(html_ad83f571aabe445e59a558811c9ca8d1);
+            
+        
+
+        circle_marker_4de90aa48b4de8898ba99826fbb3d7c6.bindPopup(popup_f94a7a193dba01d2acadbdd04576be0b)
+        ;
+
+        
+    
+    
+            var circle_marker_6db32233c19cefac4b015e0399bf3448 = L.circleMarker(
+                [39.3660991921777, 22.9509096868831],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 15.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_4042dba9d99cf561a231568f1e2f7878 = L.circleMarker(
+                [39.3660991921777, 22.9509096868831],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_487a8c9955c886a1cfb270cbef47288d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c7d83b989c6d7ad7864972c325334b8d = $(`<div id="html_c7d83b989c6d7ad7864972c325334b8d" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Π.Ε. Μαγνησίας &Π.Ε. Σποράδων, με έδρα τον Βόλο & τοπική αρμοδιότητα στην Π.Ε. Μαγνησίας&Σποράδων. </b><br>     🏢 Τμήμα Φυτικής Παραγωγής <br>     👥 4 υπάλληλοι     <hr>     • Τσαγανού Φωτούλα Προϊστάμενος Τμήμ. 2421352663<br>•  Νιζάμης Δημήτριος 2421352451<br>•  Στασινού Αμαλία 2421352402<br>•  Τσίτσικα Ευθυμία 2421352664<br></div></div>`)[0];
+                popup_487a8c9955c886a1cfb270cbef47288d.setContent(html_c7d83b989c6d7ad7864972c325334b8d);
+            
+        
+
+        circle_marker_4042dba9d99cf561a231568f1e2f7878.bindPopup(popup_487a8c9955c886a1cfb270cbef47288d)
+        ;
+
+        
+    
+    
+            var circle_marker_8ae8407469e486df33e5546b41b69847 = L.circleMarker(
+                [39.3660991921777, 22.9509096868831],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 15.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_114976b03c73235b8fa131a20987fd18 = L.circleMarker(
+                [39.3660991921777, 22.9509096868831],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_8c705a32f107780c636f73d99b71e1a0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f6dbcce1ef67c524a6bb34a78790f41c = $(`<div id="html_f6dbcce1ef67c524a6bb34a78790f41c" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Π.Ε. Μαγνησίας &Π.Ε. Σποράδων, με έδρα τον Βόλο & τοπική αρμοδιότητα στην Π.Ε. Μαγνησίας&Σποράδων. </b><br>     🏢 Τμήμα Ζωϊκής Παραγωγής<br>     👥 4 υπάλληλοι     <hr>     • Βασιλάκος Θωμάς Προϊστάμενος Τμήμ. 2421352498<br>•  Δημόπουλος Γεώργιος 2421352408<br>•  Κολιού Νικολέττα 2421352409<br>•  Παχάκη Ροδάνθη 2421352658<br></div></div>`)[0];
+                popup_8c705a32f107780c636f73d99b71e1a0.setContent(html_f6dbcce1ef67c524a6bb34a78790f41c);
+            
+        
+
+        circle_marker_114976b03c73235b8fa131a20987fd18.bindPopup(popup_8c705a32f107780c636f73d99b71e1a0)
+        ;
+
+        
+    
+    
+            var circle_marker_29a6e43f70c92fda7686f0004ced628c = L.circleMarker(
+                [39.3660991921777, 22.9509096868831],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 13.5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_c16f4c03f197fff23a09916d29d56caa = L.circleMarker(
+                [39.3660991921777, 22.9509096868831],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_0cd1d5b5ebb6577503de5e2bb083254a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_99596bb30e439f4f8dc2b986a8fdea46 = $(`<div id="html_99596bb30e439f4f8dc2b986a8fdea46" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Π.Ε. Μαγνησίας &Π.Ε. Σποράδων, με έδρα τον Βόλο & τοπική αρμοδιότητα στην Π.Ε. Μαγνησίας&Σποράδων. </b><br>     🏢 Τμήμα Αλιείας<br>     👥 3 υπάλληλοι     <hr>     • Τζαβέλα Ευφροσύνη Προϊστάμενος Τμήμ. 2421352435<br>•  Ματζαφλέρη Νίκη 2421352486<br>•  Ράγκου Βενεδίκτη 2421352434<br></div></div>`)[0];
+                popup_0cd1d5b5ebb6577503de5e2bb083254a.setContent(html_99596bb30e439f4f8dc2b986a8fdea46);
+            
+        
+
+        circle_marker_c16f4c03f197fff23a09916d29d56caa.bindPopup(popup_0cd1d5b5ebb6577503de5e2bb083254a)
+        ;
+
+        
+    
+    
+            var circle_marker_c46b67c6314cdd74fc63f036b69d90b3 = L.circleMarker(
+                [39.3660991921777, 22.9509096868831],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 12.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_ce478eb1c62052f2277ab4432529fd70 = L.circleMarker(
+                [39.3660991921777, 22.9509096868831],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_acf908a0d853be7fec5c852fe1fd9c67 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d58959c2c3ae58d916e1b840c21ab3ce = $(`<div id="html_d58959c2c3ae58d916e1b840c21ab3ce" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Π.Ε. Μαγνησίας &Π.Ε. Σποράδων, με έδρα τον Βόλο & τοπική αρμοδιότητα στην Π.Ε. Μαγνησίας&Σποράδων. </b><br>     🏢 Τμήμα Γεωργικών Μηχανημάτων και Αγροτικού Εξηλεκτρισμού <br>     👥 2 υπάλληλοι     <hr>     • Χαυτούρας Απόστολος Προϊστάμενος Τμήμ. 2421352416<br>•  Ράπτης Αθανάσιος 2421352588<br></div></div>`)[0];
+                popup_acf908a0d853be7fec5c852fe1fd9c67.setContent(html_d58959c2c3ae58d916e1b840c21ab3ce);
+            
+        
+
+        circle_marker_ce478eb1c62052f2277ab4432529fd70.bindPopup(popup_acf908a0d853be7fec5c852fe1fd9c67)
+        ;
+
+        
+    
+    
+            var circle_marker_81ee6e2c639832c1fe398dd568b08cb6 = L.circleMarker(
+                [39.3660991921777, 22.9509096868831],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 15.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_41c0cbd6be12d7f5daf800c4bd1aba92 = L.circleMarker(
+                [39.3660991921777, 22.9509096868831],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_6ba4161e294c2b32f6fb286db71ba0c9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_70698160d3de08f007d3023b8ef5f9c7 = $(`<div id="html_70698160d3de08f007d3023b8ef5f9c7" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Π.Ε. Μαγνησίας &Π.Ε. Σποράδων, με έδρα τον Βόλο & τοπική αρμοδιότητα στην Π.Ε. Μαγνησίας&Σποράδων. </b><br>     🏢 Τμήμα Διοικητικής και Γραμματειακής Υποστήριξης<br>     👥 4 υπάλληλοι     <hr>     • Σέγκλια Ασημίνα Προϊστάμενος Τμήμ. 2421352413<br>• Μπαμπαλής Στέφανος Γραμματεία 2421352583<br>•  Ντούσια Ανδρομάχη Γραμματεία 2421352414<br>•  Χατζηαβραάμ Χρυσούλα Γραμματεία 2421352583<br></div></div>`)[0];
+                popup_6ba4161e294c2b32f6fb286db71ba0c9.setContent(html_70698160d3de08f007d3023b8ef5f9c7);
+            
+        
+
+        circle_marker_41c0cbd6be12d7f5daf800c4bd1aba92.bindPopup(popup_6ba4161e294c2b32f6fb286db71ba0c9)
+        ;
+
+        
+    
+    
+            var circle_marker_d565c84bd37e0b2a0337b054316d38ff = L.circleMarker(
+                [39.183045893508, 22.75925684784064],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_e222521134e85268918a8b5e38622a09 = L.circleMarker(
+                [39.183045893508, 22.75925684784064],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_8a75ecc0c0822587efd80b7c69cd773b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f06eee89cce247984b3b1c2b5566dfec = $(`<div id="html_f06eee89cce247984b3b1c2b5566dfec" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Π.Ε. Μαγνησίας &Π.Ε. Σποράδων, με έδρα τον Βόλο & τοπική αρμοδιότητα στην Π.Ε. Μαγνησίας&Σποράδων. </b><br>     🏢 Γραφείο Αγροτικής οικονομίας Αλμυρού <br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_8a75ecc0c0822587efd80b7c69cd773b.setContent(html_f06eee89cce247984b3b1c2b5566dfec);
+            
+        
+
+        circle_marker_e222521134e85268918a8b5e38622a09.bindPopup(popup_8a75ecc0c0822587efd80b7c69cd773b)
+        ;
+
+        
+    
+    
+            var circle_marker_f62603f99a1220be4bc0493ae06d5e22 = L.circleMarker(
+                [39.3796648329, 22.7419802262],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_c65797da749843b62b71bbe1891f4a9a = L.circleMarker(
+                [39.3796648329, 22.7419802262],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_468aa153c268d3b4bbf8e45223953c1f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_82e32504957490aeda01872a089aa9c9 = $(`<div id="html_82e32504957490aeda01872a089aa9c9" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Π.Ε. Μαγνησίας &Π.Ε. Σποράδων, με έδρα τον Βόλο & τοπική αρμοδιότητα στην Π.Ε. Μαγνησίας&Σποράδων. </b><br>     🏢 Γραφείο Αγροτικής οικονομίας Βελεστίνου<br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_468aa153c268d3b4bbf8e45223953c1f.setContent(html_82e32504957490aeda01872a089aa9c9);
+            
+        
+
+        circle_marker_c65797da749843b62b71bbe1891f4a9a.bindPopup(popup_468aa153c268d3b4bbf8e45223953c1f)
+        ;
+
+        
+    
+    
+            var circle_marker_d94a22445a98649155cabc7d35b42cb0 = L.circleMarker(
+                [39.4425999902, 23.0986193741],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_e003287aba69c1575f96547a2b246e6b = L.circleMarker(
+                [39.4425999902, 23.0986193741],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_ac192f587ef4ef082eab588f6f326d9b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e66841c32838fc5ed260067ca7a1a980 = $(`<div id="html_e66841c32838fc5ed260067ca7a1a980" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Π.Ε. Μαγνησίας &Π.Ε. Σποράδων, με έδρα τον Βόλο & τοπική αρμοδιότητα στην Π.Ε. Μαγνησίας&Σποράδων. </b><br>     🏢 Γραφείο Αγροτικής οικονομίας Ζαγοράς <br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_ac192f587ef4ef082eab588f6f326d9b.setContent(html_e66841c32838fc5ed260067ca7a1a980);
+            
+        
+
+        circle_marker_e003287aba69c1575f96547a2b246e6b.bindPopup(popup_ac192f587ef4ef082eab588f6f326d9b)
+        ;
+
+        
+    
+    
+            var circle_marker_a8dc4cb251e02af80c6b52bede0a6fed = L.circleMarker(
+                [39.1189291856, 23.7247776992],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_8642d151a45a019f176b827635983757 = L.circleMarker(
+                [39.1189291856, 23.7247776992],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_15c54604b479f309a7804e82215185e8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_131b09ee6089c48fd3794fcb986935ff = $(`<div id="html_131b09ee6089c48fd3794fcb986935ff" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Π.Ε. Μαγνησίας &Π.Ε. Σποράδων, με έδρα τον Βόλο & τοπική αρμοδιότητα στην Π.Ε. Μαγνησίας&Σποράδων. </b><br>     🏢 Γραφείο Αγροτικής οικονομίας και Αλιείας Σκοπέλου<br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_15c54604b479f309a7804e82215185e8.setContent(html_131b09ee6089c48fd3794fcb986935ff);
+            
+        
+
+        circle_marker_8642d151a45a019f176b827635983757.bindPopup(popup_15c54604b479f309a7804e82215185e8)
+        ;
+
+        
+    
+    
+            var circle_marker_870290593f7b0c95c8a17fdcdfe23105 = L.circleMarker(
+                [39.3660991921777, 22.9509096868831],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 15.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_9d3c8b4606cd5a7195ee8d47767c2414 = L.circleMarker(
+                [39.3660991921777, 22.9509096868831],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_1396ff3cc69463f728c321695cb29bdb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_54e579679ea290485c3e11452df3c162 = $(`<div id="html_54e579679ea290485c3e11452df3c162" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Π.Ε. Μαγνησίας &Π.Ε. Σποράδων, με έδρα τον Βόλο & τοπική αρμοδιότητα στην Π.Ε. Μαγνησίας&Σποράδων. </b><br>     🏢 Τμήμα Αγροτικής Ανάπτυξης και Εφαρμογών Π.Ε. Μαγνησίας και Σποράδων<br>     👥 4 υπάλληλοι     <hr>     •  Σαμαρά Μαρία Προϊστάμενος Τμήμ. 2421352401 2426350321<br>•  Ναθαναηλίδου Μυροφόρα 2421352404<br>•  Ντέλλα Αλεξία 2421352415<br>• Χαλάτσης Αρτέμιος 2421352650<br></div></div>`)[0];
+                popup_1396ff3cc69463f728c321695cb29bdb.setContent(html_54e579679ea290485c3e11452df3c162);
+            
+        
+
+        circle_marker_9d3c8b4606cd5a7195ee8d47767c2414.bindPopup(popup_1396ff3cc69463f728c321695cb29bdb)
+        ;
+
+        
+    
+    
+            var circle_marker_6259317dcfcbd5fba3d41af7ee83750e = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 10.5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_adf4a50d7313a492e3a047e8df00d636 = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_3197799f7de9476acfce617f26454e1f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ed19c0324a270c09cda5d9b477293d81 = $(`<div id="html_ed19c0324a270c09cda5d9b477293d81" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Περιφερειακής Ενότητας Τρικάλων, με έδρα τα Τρίκαλα και τοπική αρμοδιότητα στην Π.Ε. Τρικάλων. </b><br>     🏢 Διεύθυνση Αγροτικής Οικονομίας Περιφερειακής Ενότητας Τρικάλων, με έδρα τα Τρίκαλα και τοπική αρμοδιότητα στην Π.Ε. Τρικάλων. <br>     👥 1 υπάλληλοι     <hr>     • Προϊστάμενος Διεύθυνσης: Καρακούση Αργυρώ Τηλ. 2431351650<br></div></div>`)[0];
+                popup_3197799f7de9476acfce617f26454e1f.setContent(html_ed19c0324a270c09cda5d9b477293d81);
+            
+        
+
+        circle_marker_adf4a50d7313a492e3a047e8df00d636.bindPopup(popup_3197799f7de9476acfce617f26454e1f)
+        ;
+
+        
+    
+    
+            var circle_marker_10e458a185b38120918158f13b567df1 = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 15.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_cff89598ef2a20e25c80d44c27455e00 = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_39b263ff93b0dfa21be9b3461aa217e5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_22eee8f3aa951529b95f80aa5a7adb5b = $(`<div id="html_22eee8f3aa951529b95f80aa5a7adb5b" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Περιφερειακής Ενότητας Τρικάλων, με έδρα τα Τρίκαλα και τοπική αρμοδιότητα στην Π.Ε. Τρικάλων. </b><br>     🏢 Τμήμα Προστασίας Φυτών, Ποιοτικού και Φυτοϋγειονομικού Ελέγχου<br>     👥 4 υπάλληλοι     <hr>     • Ντίνου Γεωργία Αναπλ. Προϊστ. Τμήμ. 2431351603<br>•  Γαλάνης Ιωάννης 2431351604<br>•  Κατσικά Κυριακή 2431351603<br>•  Κουκουμπάνης Απόστολος 2431351604<br></div></div>`)[0];
+                popup_39b263ff93b0dfa21be9b3461aa217e5.setContent(html_22eee8f3aa951529b95f80aa5a7adb5b);
+            
+        
+
+        circle_marker_cff89598ef2a20e25c80d44c27455e00.bindPopup(popup_39b263ff93b0dfa21be9b3461aa217e5)
+        ;
+
+        
+    
+    
+            var circle_marker_181cd3a535a117aa82c40b175098481a = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#e74c3c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 16.5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_9143ad2e53be33586e0e3bbd94222ff0 = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_484a01445b2b59d6b939c631debc0443 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d6d8ca981f17d118867f4fa470c2a5b7 = $(`<div id="html_d6d8ca981f17d118867f4fa470c2a5b7" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Περιφερειακής Ενότητας Τρικάλων, με έδρα τα Τρίκαλα και τοπική αρμοδιότητα στην Π.Ε. Τρικάλων. </b><br>     🏢 Τμήμα Φυτικής Παραγωγής<br>     👥 5 υπάλληλοι     <hr>     • Μαραγκού Ανδρομάχη Αναπλ. Προϊστ. Τμήμ. 2431351649<br>•  Λύκα Αθηνά 2431351614<br>•  Μπακουρτζή Σταματία 2431351612<br>•  Ρακοβίτης Νικόλαος 2431351610<br>•  Τσαλκιτζόγλου Μαρία 2431351614<br></div></div>`)[0];
+                popup_484a01445b2b59d6b939c631debc0443.setContent(html_d6d8ca981f17d118867f4fa470c2a5b7);
+            
+        
+
+        circle_marker_9143ad2e53be33586e0e3bbd94222ff0.bindPopup(popup_484a01445b2b59d6b939c631debc0443)
+        ;
+
+        
+    
+    
+            var circle_marker_ad6f113b88283c3af4dc13dcaa081819 = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#e74c3c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 16.5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_99e0c9c75dc89f5f0f4c753f68c61f42 = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_e344152465474b0b8c17ac13cf968678 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0fd7fffdee07d442a40656b81ea9d024 = $(`<div id="html_0fd7fffdee07d442a40656b81ea9d024" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Περιφερειακής Ενότητας Τρικάλων, με έδρα τα Τρίκαλα και τοπική αρμοδιότητα στην Π.Ε. Τρικάλων. </b><br>     🏢 Τμήμα Ζωϊκής Παραγωγής<br>     👥 5 υπάλληλοι     <hr>     •  Ιακωβάκη Ελένη Αναπλ. Προϊστ. Τμήμ. 2431351608<br>•  Γκαντζιού Παναγιώτα 2431351606<br>•  Πάντος Σωκράτης 2431351605<br>•  Παπανικολάου Ελευθερία 2431351610<br>•  Τζέλης Ευάγγελος 2431351609<br></div></div>`)[0];
+                popup_e344152465474b0b8c17ac13cf968678.setContent(html_0fd7fffdee07d442a40656b81ea9d024);
+            
+        
+
+        circle_marker_99e0c9c75dc89f5f0f4c753f68c61f42.bindPopup(popup_e344152465474b0b8c17ac13cf968678)
+        ;
+
+        
+    
+    
+            var circle_marker_6c766b2f6b822fbd52bcb8c0c43cd9f2 = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 10.5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_4bff06da17f899cca14fd97c9aa08261 = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_4a9e01411fc2fc83779001317f7d62a5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fc25000f4f3f0f2f5d91f43d5a1fe141 = $(`<div id="html_fc25000f4f3f0f2f5d91f43d5a1fe141" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Περιφερειακής Ενότητας Τρικάλων, με έδρα τα Τρίκαλα και τοπική αρμοδιότητα στην Π.Ε. Τρικάλων. </b><br>     🏢 Τμήμα Αλιείας<br>     👥 1 υπάλληλοι     <hr>     • Καρακούση Αργυρώ Προϊστάμενος Δ/νσης 2431351650<br></div></div>`)[0];
+                popup_4a9e01411fc2fc83779001317f7d62a5.setContent(html_fc25000f4f3f0f2f5d91f43d5a1fe141);
+            
+        
+
+        circle_marker_4bff06da17f899cca14fd97c9aa08261.bindPopup(popup_4a9e01411fc2fc83779001317f7d62a5)
+        ;
+
+        
+    
+    
+            var circle_marker_4bed24ca2e30ca33e7eef2305d716697 = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 15.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_905dfc845523ad0bcf30ed2013aac9ad = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_369460403113bd4a5690572b2310aebe = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a2ff29afa8e2cd40724b93ccca56ee6a = $(`<div id="html_a2ff29afa8e2cd40724b93ccca56ee6a" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Περιφερειακής Ενότητας Τρικάλων, με έδρα τα Τρίκαλα και τοπική αρμοδιότητα στην Π.Ε. Τρικάλων. </b><br>     🏢 Τμήμα Γεωργικών Μηχανημάτων και Αγροτικού Εξηλεκτρισμού <br>     👥 4 υπάλληλοι     <hr>     • Νταμάγκα Ευαγγελία Αναπλ. Προϊστ. Τμήμ. 2431351643<br>•  Ευαγγελοπούλου Μαρία 2431351642<br>•  Ζουλιανίτη Γεωργία 2431351645<br>•  Κακαλιάγκας Γεώργιος 2431351642<br></div></div>`)[0];
+                popup_369460403113bd4a5690572b2310aebe.setContent(html_a2ff29afa8e2cd40724b93ccca56ee6a);
+            
+        
+
+        circle_marker_905dfc845523ad0bcf30ed2013aac9ad.bindPopup(popup_369460403113bd4a5690572b2310aebe)
+        ;
+
+        
+    
+    
+            var circle_marker_6cf044ca1659c8034ef5c041793d3713 = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 12.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_922edba2c9d10846b79009f095b1f7e6 = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_49e2298ab5ead3c3cc8c50401c32fa05 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0bd298f06f9587b9e6195be3d069c0e1 = $(`<div id="html_0bd298f06f9587b9e6195be3d069c0e1" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Περιφερειακής Ενότητας Τρικάλων, με έδρα τα Τρίκαλα και τοπική αρμοδιότητα στην Π.Ε. Τρικάλων. </b><br>     🏢 Τμήμα Διοικητικής και Γραμματειακής Υποστήριξης<br>     👥 2 υπάλληλοι     <hr>     • Χαχάμη Μαρία Προϊστάμενος Τμήμ. 2431351648<br>•  Πατσιατζή Ελένη 2431351647<br></div></div>`)[0];
+                popup_49e2298ab5ead3c3cc8c50401c32fa05.setContent(html_0bd298f06f9587b9e6195be3d069c0e1);
+            
+        
+
+        circle_marker_922edba2c9d10846b79009f095b1f7e6.bindPopup(popup_49e2298ab5ead3c3cc8c50401c32fa05)
+        ;
+
+        
+    
+    
+            var circle_marker_d4fc669d64ec99f7d5a990f351beb414 = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 13.5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_dd20ec8a86724232c50ef2e292b243d6 = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_100f9231f09fcdcd7b1067c357dca974 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_59dc6785c7162a54727a0af3f0d0363b = $(`<div id="html_59dc6785c7162a54727a0af3f0d0363b" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Περιφερειακής Ενότητας Τρικάλων, με έδρα τα Τρίκαλα και τοπική αρμοδιότητα στην Π.Ε. Τρικάλων. </b><br>     🏢  Τμήμα Αγροτικής Ανάπτυξης και Εφαρμογών Π.Ε. Τρικάλων<br>     👥 3 υπάλληλοι     <hr>     • Προϊστάμενος Τμήματος: Μοσχόβη Αντιόπη<br>•  Ζυγουράκη Στέλλα 2431351641<br>•  Τσιουρής Δημήτριος 2431351646<br></div></div>`)[0];
+                popup_100f9231f09fcdcd7b1067c357dca974.setContent(html_59dc6785c7162a54727a0af3f0d0363b);
+            
+        
+
+        circle_marker_dd20ec8a86724232c50ef2e292b243d6.bindPopup(popup_100f9231f09fcdcd7b1067c357dca974)
+        ;
+
+        
+    
+    
+            var circle_marker_e50e0173fdc17c1e6fdb375b8876e17e = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 15.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_af0407b63c01ff992a3a3360d5813653 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_b5610660b01baf37bf59e7b1ff388c52 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_efa00d4a8512ab02903de629124adee6 = $(`<div id="html_efa00d4a8512ab02903de629124adee6" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Περιφέρεια Θεσσαλίας</b><br>     🏢 Τμήμα Προγραμματισμού<br>     👥 4 υπάλληλοι     <hr>     • Κλεισιάρη Μαρία Προϊστάμενος Τμήμ. 2413511255<br>•  Γκίζα Βασιλική 2413511258<br>•  Κατσιλέρος Γεώργιος 2413511253<br>•  Παπαδοπούλου Αγγελική 2413511257<br></div></div>`)[0];
+                popup_b5610660b01baf37bf59e7b1ff388c52.setContent(html_efa00d4a8512ab02903de629124adee6);
+            
+        
+
+        circle_marker_af0407b63c01ff992a3a3360d5813653.bindPopup(popup_b5610660b01baf37bf59e7b1ff388c52)
+        ;
+
+        
+    
+    
+            var circle_marker_868efbdb1f2801017b50096dac922285 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 15.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_321ba7a07a470e4da67b1eecf09844bd = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_0b71e5c0968063855184ceae7a933225 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8e7979f69ce3fd80a5d01ede66911be7 = $(`<div id="html_8e7979f69ce3fd80a5d01ede66911be7" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Περιφέρεια Θεσσαλίας</b><br>     🏢 Τμήμα Φυτικής και Ζωϊκής Παραγωγής και Αλιείας  <br>     👥 4 υπάλληλοι     <hr>     •  Σαμαρά Ζωή Προϊστάμενος Τμήμ. 2413511254<br>•  Δικάρου Ευαγγελία 2413511137<br>•  Σταμούλης Παναγιώτης 2413511185<br>•  Χαχόπουλος Ευάγγελος 2413511252<br></div></div>`)[0];
+                popup_0b71e5c0968063855184ceae7a933225.setContent(html_8e7979f69ce3fd80a5d01ede66911be7);
+            
+        
+
+        circle_marker_321ba7a07a470e4da67b1eecf09844bd.bindPopup(popup_0b71e5c0968063855184ceae7a933225)
+        ;
+
+        
+    
+    
+            var circle_marker_c11fecf1af2fc8dbbed754f429796683 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 12.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_cdc9b083b10fa37603dc8cac82dbb129 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_f31cdd52c7a98019ce9cb80f72c3069a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_02cb9c352b748603cde9d3058b6e857c = $(`<div id="html_02cb9c352b748603cde9d3058b6e857c" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Περιφέρεια Θεσσαλίας</b><br>     🏢 Τμήμα Προβολής και Προώθησης Αγροτικών Προϊόντων<br>     👥 2 υπάλληλοι     <hr>     • Κανάκης Γεώργιος Αναπλ. Προϊστ. Τμήμ. 2413511110<br>•  Γεωργιάδου Γεωργία 2413511105<br></div></div>`)[0];
+                popup_f31cdd52c7a98019ce9cb80f72c3069a.setContent(html_02cb9c352b748603cde9d3058b6e857c);
+            
+        
+
+        circle_marker_cdc9b083b10fa37603dc8cac82dbb129.bindPopup(popup_f31cdd52c7a98019ce9cb80f72c3069a)
+        ;
+
+        
+    
+    
+            var circle_marker_b23afb3ae869425f70ecb6bc18c76562 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 10.5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_a984580f0d8640c4aa3e378fafb7690f = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_cbc9403f675179ae5d3ed79f879a40b5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c2adc4a3a0adc1e2b1dc6c8de3279a99 = $(`<div id="html_c2adc4a3a0adc1e2b1dc6c8de3279a99" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Περιφέρεια Θεσσαλίας</b><br>     🏢 Τμήμα Διοικητικής και Γραμματειακής Υποστήριξης <br>     👥 1 υπάλληλοι     <hr>     • Χαλιβέρα Ανθή Γραμματεία 2413511306<br></div></div>`)[0];
+                popup_cbc9403f675179ae5d3ed79f879a40b5.setContent(html_c2adc4a3a0adc1e2b1dc6c8de3279a99);
+            
+        
+
+        circle_marker_a984580f0d8640c4aa3e378fafb7690f.bindPopup(popup_cbc9403f675179ae5d3ed79f879a40b5)
+        ;
+
+        
+    
+    
+            var circle_marker_abdd122e3a25610971111d37edb8f8f7 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#e74c3c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 18.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_8a6ced258fd5e3e7c6351e852a87510c = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_626929b25929b1771207216e774de79b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_adf1fc4c0b4481edf948bc414256cb9f = $(`<div id="html_adf1fc4c0b4481edf948bc414256cb9f" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Περιφερειακής Ενότητας Λάρισας, με έδρα τη Λάρισα και τοπική αρμοδιότητα στην Π.Ε. Λάρισας. </b><br>     🏢 Τμήμα Προστασίας Φυτών, Ποιοτικού και Φυτοϋγειονομικού Ελέγχου<br>     👥 6 υπάλληλοι     <hr>     •  Σταματοπούλου Αναστασία Αναπλ. Προϊστ. Τμήμ. 2413511119<br>•  Δραγοΐδου Αικατερίνη 2413511200<br>•  Εξάρχου Αγγελική 2413511181<br>•  Κατσίκα Ελένη 2143511120<br>•  Λιακατάς Αθανάσιος 2413511157<br>•  Ντίνος Αλέξανδρος 2413511166<br></div></div>`)[0];
+                popup_626929b25929b1771207216e774de79b.setContent(html_adf1fc4c0b4481edf948bc414256cb9f);
+            
+        
+
+        circle_marker_8a6ced258fd5e3e7c6351e852a87510c.bindPopup(popup_626929b25929b1771207216e774de79b)
+        ;
+
+        
+    
+    
+            var circle_marker_843e000aff3d456e050b51b7b80800df = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 15.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_e1560433c7ffac22244b8765c91e4e89 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_aecee5ad4f1108049344c27b0e228051 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_782194c9889a0d031c3f402befa62866 = $(`<div id="html_782194c9889a0d031c3f402befa62866" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Περιφερειακής Ενότητας Λάρισας, με έδρα τη Λάρισα και τοπική αρμοδιότητα στην Π.Ε. Λάρισας. </b><br>     🏢 Τμήμα Αγροτικής Ανάπτυξης και Εφαρμογών Π.Ε. Λάρισας<br>     👥 4 υπάλληλοι     <hr>     •  Ζιώγας Κωνσταντίνος Προϊστάμενος Τμήμ. 2413511125<br>•  Γκίζα Ιωάννα 2413511256<br>•  Δομοξούδη Μαρία 2413511172<br>•  Τσάτσα Αναστασία 2413511161<br></div></div>`)[0];
+                popup_aecee5ad4f1108049344c27b0e228051.setContent(html_782194c9889a0d031c3f402befa62866);
+            
+        
+
+        circle_marker_e1560433c7ffac22244b8765c91e4e89.bindPopup(popup_aecee5ad4f1108049344c27b0e228051)
+        ;
+
+        
+    
+    
+            var circle_marker_661fdfaa8545e3deb89f72fa3eaf9ed8 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 15.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_0eaf1f0018784b58eba8299d359db887 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_08afe9b1f23a41c6f74617e55a92bd96 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8b7805a4ae5e4c25c2b4609b8acb6085 = $(`<div id="html_8b7805a4ae5e4c25c2b4609b8acb6085" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Περιφερειακής Ενότητας Λάρισας, με έδρα τη Λάρισα και τοπική αρμοδιότητα στην Π.Ε. Λάρισας. </b><br>     🏢 Τμήμα Διοικητικής και Γραμματειακής Υποστήριξης <br>     👥 4 υπάλληλοι     <hr>     •  Χρόνη Βασιλική Προϊστάμενος Τμήμ. 2413511132<br>• Γκαρέλη Χρυσούλα Γραμματεία 2413511188<br>•  Νατσίδης Παναγιώτης Γραμματεία 2413511129<br>•  Ρέτζιος Αθανάσιος 2413511131<br></div></div>`)[0];
+                popup_08afe9b1f23a41c6f74617e55a92bd96.setContent(html_8b7805a4ae5e4c25c2b4609b8acb6085);
+            
+        
+
+        circle_marker_0eaf1f0018784b58eba8299d359db887.bindPopup(popup_08afe9b1f23a41c6f74617e55a92bd96)
+        ;
+
+        
+    
+    
+            var circle_marker_52c751c80605118a44c8adf3658784fb = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#e74c3c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 16.5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_0a617b83ab8f4b2433536886824b57f3 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_48801b281d2bfbe79dd9f0332cf9e5df = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_dda3c374fb5048ef933a68c154da908f = $(`<div id="html_dda3c374fb5048ef933a68c154da908f" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Περιφερειακής Ενότητας Λάρισας, με έδρα τη Λάρισα και τοπική αρμοδιότητα στην Π.Ε. Λάρισας. </b><br>     🏢 Τμήμα Γεωργικών Μηχανημάτων και Αγροτικού Εξηλεκτρισμού<br>     👥 5 υπάλληλοι     <hr>     • Σπανός Βασίλειος Αναπλ. Προϊστ. Τμήμ. 2413511122<br>•  Ζαφειρίου Σωτηρία 2413511173<br>•  Μπότα Ευαγγελία 2413511127<br>•  Νικολάου Ευστράτιος 2413511148<br>•  Παπαδήμας Κωνσταντίνος 2413511152<br></div></div>`)[0];
+                popup_48801b281d2bfbe79dd9f0332cf9e5df.setContent(html_dda3c374fb5048ef933a68c154da908f);
+            
+        
+
+        circle_marker_0a617b83ab8f4b2433536886824b57f3.bindPopup(popup_48801b281d2bfbe79dd9f0332cf9e5df)
+        ;
+
+        
+    
+    
+            var circle_marker_f82f3f3b11541e51eca21005d6dde198 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#e74c3c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 18.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_b4a1e8e6bb5eaab8e7f87219876fa18d = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_ce2badbdb8d81609c36428f6334248d2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_97e701925cf6d6095f90b6f447715ebb = $(`<div id="html_97e701925cf6d6095f90b6f447715ebb" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Περιφερειακής Ενότητας Λάρισας, με έδρα τη Λάρισα και τοπική αρμοδιότητα στην Π.Ε. Λάρισας. </b><br>     🏢 Τμήμα Αγροτικής Οικονομίας Φαρσάλων <br>     👥 6 υπάλληλοι     <hr>     • Πίχλιβας Δημήτριος Αναπλ. Προϊστ. Δ/νσης 2413511134<br>•  Γκέβρος Ιωάννης 2491022294<br>•  Δημακοπούλου Κωνσταντία 2491022294<br>•  Μπουλούτσος Κωνσταντίνος 2491022294<br>•  Ξυνογαλάς Νίκος 2491022294<br>•  Φυτιλής Αθανάσιος 2491022294<br></div></div>`)[0];
+                popup_ce2badbdb8d81609c36428f6334248d2.setContent(html_97e701925cf6d6095f90b6f447715ebb);
+            
+        
+
+        circle_marker_b4a1e8e6bb5eaab8e7f87219876fa18d.bindPopup(popup_ce2badbdb8d81609c36428f6334248d2)
+        ;
+
+        
+    
+    
+            var circle_marker_c53efabba863a2ebdc953d33a286e2ab = L.circleMarker(
+                [39.7388604, 22.2882216],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 12.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_b8a2fef7131bd6be99207e828eafda45 = L.circleMarker(
+                [39.7388604, 22.2882216],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_8e86ff1566d311e6a06e9fdd627b3158 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c860db0370df0d239731dce964edf64f = $(`<div id="html_c860db0370df0d239731dce964edf64f" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Περιφερειακής Ενότητας Λάρισας, με έδρα τη Λάρισα και τοπική αρμοδιότητα στην Π.Ε. Λάρισας. </b><br>     🏢 Τμήμα Αγροτικής Οικονομίας Τυρνάβου<br>     👥 2 υπάλληλοι     <hr>     •  Μαλάκου Αθηνά Αναπλ. Προϊστ. Τμήμ. 2492022251<br>•  Χαρχαντής Δημήτριος 2492022251<br></div></div>`)[0];
+                popup_8e86ff1566d311e6a06e9fdd627b3158.setContent(html_c860db0370df0d239731dce964edf64f);
+            
+        
+
+        circle_marker_b8a2fef7131bd6be99207e828eafda45.bindPopup(popup_8e86ff1566d311e6a06e9fdd627b3158)
+        ;
+
+        
+    
+    
+            var circle_marker_c49b73cfdb8601ae23f3dcb72a139840 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 12.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_e6b3fbda8707e6c5a387ef9dec60164b = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_8f59a0f6c53aef0576a7654cbc97544b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b91ed98303f6e81961dfa6a611aa70f0 = $(`<div id="html_b91ed98303f6e81961dfa6a611aa70f0" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Περιφερειακής Ενότητας Λάρισας, με έδρα τη Λάρισα και τοπική αρμοδιότητα στην Π.Ε. Λάρισας. </b><br>     🏢 Τμήμα Αγροτικής Οικονομίας Ελασσόνας <br>     👥 2 υπάλληλοι     <hr>     • Κουστίκας Γεώργιος Αναπλ. Προϊστ. Τμήμ. 2493029713<br>•  Τσόγκα Σοφία 2493029710<br></div></div>`)[0];
+                popup_8f59a0f6c53aef0576a7654cbc97544b.setContent(html_b91ed98303f6e81961dfa6a611aa70f0);
+            
+        
+
+        circle_marker_e6b3fbda8707e6c5a387ef9dec60164b.bindPopup(popup_8f59a0f6c53aef0576a7654cbc97544b)
+        ;
+
+        
+    
+    
+            var circle_marker_fa89ec579fb320791977e90e4bd129b5 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_75465582da116a8f82e6b9e4a1754cdb = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_4b08dde3888862868a39883303f81b25 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1b314cbaed82dfb7a15eba844252cccc = $(`<div id="html_1b314cbaed82dfb7a15eba844252cccc" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Περιφερειακής Ενότητας Λάρισας, με έδρα τη Λάρισα και τοπική αρμοδιότητα στην Π.Ε. Λάρισας. </b><br>     🏢 Γραφείο Αγροτικής Οικονομίας Πυργετού <br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_4b08dde3888862868a39883303f81b25.setContent(html_1b314cbaed82dfb7a15eba844252cccc);
+            
+        
+
+        circle_marker_75465582da116a8f82e6b9e4a1754cdb.bindPopup(popup_4b08dde3888862868a39883303f81b25)
+        ;
+
+        
+    
+    
+            var circle_marker_9b89f81ae52ce631a1bc08205f06bffb = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 12.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_8199dcff9d9379786922efb475fce61b = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_56cdabf0ee8a403c31d1cd12207b8d87 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0bbaf994ef997edb411faa57a437b772 = $(`<div id="html_0bbaf994ef997edb411faa57a437b772" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Περιφερειακής Ενότητας Λάρισας, με έδρα τη Λάρισα και τοπική αρμοδιότητα στην Π.Ε. Λάρισας. </b><br>     🏢 Τμήμα Αλιείας<br>     👥 2 υπάλληλοι     <hr>     • Χύτα Ελένη Αναπλ. Προϊστ. Τμήμ. 2413511162<br>•  Πατάκη Ζωή 2413511150<br></div></div>`)[0];
+                popup_56cdabf0ee8a403c31d1cd12207b8d87.setContent(html_0bbaf994ef997edb411faa57a437b772);
+            
+        
+
+        circle_marker_8199dcff9d9379786922efb475fce61b.bindPopup(popup_56cdabf0ee8a403c31d1cd12207b8d87)
+        ;
+
+        
+    
+    
+            var circle_marker_8969f060037f0f82ccd307a64fd66461 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 15.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_7aceb40417927f9f401d3a63dcd4dd10 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_c6001323ef3a7f510fb78262e73a8015 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0a7a84cd9c2b7f466d6f371c5dae7015 = $(`<div id="html_0a7a84cd9c2b7f466d6f371c5dae7015" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Περιφερειακής Ενότητας Λάρισας, με έδρα τη Λάρισα και τοπική αρμοδιότητα στην Π.Ε. Λάρισας. </b><br>     🏢 Τμήμα Ζωϊκής Παραγωγής<br>     👥 4 υπάλληλοι     <hr>     • Τσιάχα Βασιλική Προϊστάμενος Τμήμ. 2413511118<br>•  Ζιωγάκης Αλέξανδρος 2413511123<br>•  Μουλάς Κωνσταντίνος 2413511112<br>•  Μπατζηλιώτης Στέργιος 2413511114<br></div></div>`)[0];
+                popup_c6001323ef3a7f510fb78262e73a8015.setContent(html_0a7a84cd9c2b7f466d6f371c5dae7015);
+            
+        
+
+        circle_marker_7aceb40417927f9f401d3a63dcd4dd10.bindPopup(popup_c6001323ef3a7f510fb78262e73a8015)
+        ;
+
+        
+    
+    
+            var circle_marker_a13ab214528a17d75924477aea03cdc8 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#e74c3c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 21.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_2957f4ff69ecdf5cd625d84e6ae9544c = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 17.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_a119e277fe09ee7c15c80c4de03e0c86 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ec2e3374904bc627c4d73e7e79f07852 = $(`<div id="html_ec2e3374904bc627c4d73e7e79f07852" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Αγροτικής Οικονομίας Περιφερειακής Ενότητας Λάρισας, με έδρα τη Λάρισα και τοπική αρμοδιότητα στην Π.Ε. Λάρισας. </b><br>     🏢 Τμήμα Φυτικής Παραγωγής <br>     👥 8 υπάλληλοι     <hr>     • Παπατζέλου Βασιλική Αναπλ. Προϊστ. Τμήμ. 2413511140<br>•  Κιτσικούδη Δέσποινα 2413511136<br>•  Κουμπούρας Θεοχάρης 2413511144<br>•  Κωνσταντινίδου Μαρία 2413511313<br>•  Νικολάου Αμαλία 2413511170<br>•  Παπαδημητρίου Ελένη 2413511116<br>•  Παπαναστασίου Παναγιώτης 2413511154<br>•  Παππάς Ιωάννης 2413511148<br></div></div>`)[0];
+                popup_a119e277fe09ee7c15c80c4de03e0c86.setContent(html_ec2e3374904bc627c4d73e7e79f07852);
+            
+        
+
+        circle_marker_2957f4ff69ecdf5cd625d84e6ae9544c.bindPopup(popup_a119e277fe09ee7c15c80c4de03e0c86)
+        ;
+
+        
+    
+    
+            var circle_marker_fee191e37f53b240e9b7d53bb586292b = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 10.5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_b9935c17395324036d1c0706fec752c5 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_ad5d818b033b047c18cc59c6599a8c91 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a30a562238a30d773890a0ead1ee8918 = $(`<div id="html_a30a562238a30d773890a0ead1ee8918" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Κτηνιατρικής Περιφέρειας Θεσσαλίας, με έδρα τη Λάρισα και τοπική αρμοδιότητα σε όλη την Περιφέρεια Θεσσαλίας </b><br>     🏢 Διεύθυνση Κτηνιατρικής Περιφέρειας Θεσσαλίας, με έδρα τη Λάρισα και τοπική αρμοδιότητα σε όλη την Περιφέρεια Θεσσαλίας <br>     👥 1 υπάλληλοι     <hr>     • Προϊστάμενος Διεύθυνσης: Κωνσταντινίδης Αθανάσιος Τηλ. 2413511286<br></div></div>`)[0];
+                popup_ad5d818b033b047c18cc59c6599a8c91.setContent(html_a30a562238a30d773890a0ead1ee8918);
+            
+        
+
+        circle_marker_b9935c17395324036d1c0706fec752c5.bindPopup(popup_ad5d818b033b047c18cc59c6599a8c91)
+        ;
+
+        
+    
+    
+            var circle_marker_7d19e5419ccbaf8ee65dc3975b72ec28 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 15.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_83dde5595d95e2a24d92fe8bf011adf5 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_2d203bf8f87d36c638d9ac2608ef285b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_69cd8f7f0dff9d1b0499f2f52a382ca7 = $(`<div id="html_69cd8f7f0dff9d1b0499f2f52a382ca7" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Κτηνιατρικής Περιφέρειας Θεσσαλίας, με έδρα τη Λάρισα και τοπική αρμοδιότητα σε όλη την Περιφέρεια Θεσσαλίας </b><br>     🏢 Τμήμα Υγείας των Ζώων<br>     👥 4 υπάλληλοι     <hr>     • Καρτσούλης Ευάγγελος Προϊστάμενος Τμήμ. 2413511277<br>•  Σακοράφα Χριστίνα 2413511278<br>•  Τσαρούχα Αλίκη 2413511280<br>•  Τσιαγγάλη Στεφανία 2413511249<br></div></div>`)[0];
+                popup_2d203bf8f87d36c638d9ac2608ef285b.setContent(html_69cd8f7f0dff9d1b0499f2f52a382ca7);
+            
+        
+
+        circle_marker_83dde5595d95e2a24d92fe8bf011adf5.bindPopup(popup_2d203bf8f87d36c638d9ac2608ef285b)
+        ;
+
+        
+    
+    
+            var circle_marker_c37e9ae406f5423eda03c4724a02faba = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 12.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_ba8a88c59f88ff012686e237b422fc9c = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_5655e9c5402b4327a0998b9d3b09b5ae = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c42335b3fa921298ce4af8367bf0cf2e = $(`<div id="html_c42335b3fa921298ce4af8367bf0cf2e" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Κτηνιατρικής Περιφέρειας Θεσσαλίας, με έδρα τη Λάρισα και τοπική αρμοδιότητα σε όλη την Περιφέρεια Θεσσαλίας </b><br>     🏢 Τμήμα Κτηνιατρικής Δημόσιας Υγείας <br>     👥 2 υπάλληλοι     <hr>     • Τσιαμπαλής Παναγιώτης Προϊστάμενος Τμήμ. 2413511273<br>•  Κουτίνας Αθανάσιος 2413511274<br></div></div>`)[0];
+                popup_5655e9c5402b4327a0998b9d3b09b5ae.setContent(html_c42335b3fa921298ce4af8367bf0cf2e);
+            
+        
+
+        circle_marker_ba8a88c59f88ff012686e237b422fc9c.bindPopup(popup_5655e9c5402b4327a0998b9d3b09b5ae)
+        ;
+
+        
+    
+    
+            var circle_marker_b25ad7a293912ad5676c6cf528f6aefa = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 12.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_15e87373e49b00cc4aeaa983d7cb84ff = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_8e96d6c76d0d107fc368e05569a95dc5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_54191049872591fb5c7368cfab2fcaef = $(`<div id="html_54191049872591fb5c7368cfab2fcaef" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Κτηνιατρικής Περιφέρειας Θεσσαλίας, με έδρα τη Λάρισα και τοπική αρμοδιότητα σε όλη την Περιφέρεια Θεσσαλίας </b><br>     🏢 Τμήμα Προστασίας Ζώων, Φαρμάκων&Κτηνιατρικών Εφαρμογών<br>     👥 2 υπάλληλοι     <hr>     • Λιάκου Μαρία 2413511289<br>• Φακή Αικατερίνη 2413511275<br></div></div>`)[0];
+                popup_8e96d6c76d0d107fc368e05569a95dc5.setContent(html_54191049872591fb5c7368cfab2fcaef);
+            
+        
+
+        circle_marker_15e87373e49b00cc4aeaa983d7cb84ff.bindPopup(popup_8e96d6c76d0d107fc368e05569a95dc5)
+        ;
+
+        
+    
+    
+            var circle_marker_388a0ccd3eeb18868c0a08b5201ab2fe = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 13.5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_2d411c7ed6b213816c14952317e718b1 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_9499519a7640c547fe6236f94207a99a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_601d3f391a550b73953769d9f0de9d7c = $(`<div id="html_601d3f391a550b73953769d9f0de9d7c" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Κτηνιατρικής Περιφέρειας Θεσσαλίας, με έδρα τη Λάρισα και τοπική αρμοδιότητα σε όλη την Περιφέρεια Θεσσαλίας </b><br>     🏢 Τμήμα Κτηνιατρικής Λάρισας <br>     👥 3 υπάλληλοι     <hr>     •  Χατζή Φωτεινή Προϊστάμενος Τμήμ. 2413511281<br>• Καούνας Χαράλαμπος Γραμματεία 2413511288<br>•  Φώτη Μαρίκα 2413511283<br></div></div>`)[0];
+                popup_9499519a7640c547fe6236f94207a99a.setContent(html_601d3f391a550b73953769d9f0de9d7c);
+            
+        
+
+        circle_marker_2d411c7ed6b213816c14952317e718b1.bindPopup(popup_9499519a7640c547fe6236f94207a99a)
+        ;
+
+        
+    
+    
+            var circle_marker_ca6a18b34771cb8d30312d16360be099 = L.circleMarker(
+                [39.8951530670595, 22.1868794238016],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 13.5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_438e74bfef466c616609224e0ae6d604 = L.circleMarker(
+                [39.8951530670595, 22.1868794238016],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_c8f51b4d68beb1a356412d28325ba49f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3e3bbb67f451bb0567fb00ac692d3bf0 = $(`<div id="html_3e3bbb67f451bb0567fb00ac692d3bf0" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Κτηνιατρικής Περιφέρειας Θεσσαλίας, με έδρα τη Λάρισα και τοπική αρμοδιότητα σε όλη την Περιφέρεια Θεσσαλίας </b><br>     🏢 Τμήμα Κτηνιατρικής Ελασσόνας<br>     👥 3 υπάλληλοι     <hr>     • Παπαστερίου Δημήτριος Προϊστάμενος Τμήμ. 2493022358<br>•  Κωστόπουλος Δημήτριος 2493022358<br>•  Σκόρδος Αλέξανδρος 2493022358<br></div></div>`)[0];
+                popup_c8f51b4d68beb1a356412d28325ba49f.setContent(html_3e3bbb67f451bb0567fb00ac692d3bf0);
+            
+        
+
+        circle_marker_438e74bfef466c616609224e0ae6d604.bindPopup(popup_c8f51b4d68beb1a356412d28325ba49f)
+        ;
+
+        
+    
+    
+            var circle_marker_238da859cf9f69ac917d82db0765576f = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 10.5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_88e06dc7ba8443d4d2b48d70bb97cb8b = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_1ff8b299346bd8a2e42bd51c55e698b4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_23423003a9958c86ecb5ca76910726e7 = $(`<div id="html_23423003a9958c86ecb5ca76910726e7" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Κτηνιατρικής Περιφέρειας Θεσσαλίας, με έδρα τη Λάρισα και τοπική αρμοδιότητα σε όλη την Περιφέρεια Θεσσαλίας </b><br>     🏢 Τμήμα Κτηνιατρικής Φαρσάλων<br>     👥 1 υπάλληλοι     <hr>     • Σακκά Ελένη Γραμματεία 2491022497<br></div></div>`)[0];
+                popup_1ff8b299346bd8a2e42bd51c55e698b4.setContent(html_23423003a9958c86ecb5ca76910726e7);
+            
+        
+
+        circle_marker_88e06dc7ba8443d4d2b48d70bb97cb8b.bindPopup(popup_1ff8b299346bd8a2e42bd51c55e698b4)
+        ;
+
+        
+    
+    
+            var circle_marker_5eb28e6eeb8850a3140d0f7dfdbbd780 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_4918ff957cef1829ed95f6597b1f58cd = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_e3d367762881f1f837f1e80800363e83 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3c38cb79d8bdcd33333e891b48ab0f75 = $(`<div id="html_3c38cb79d8bdcd33333e891b48ab0f75" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Κτηνιατρικής Περιφέρειας Θεσσαλίας, με έδρα τη Λάρισα και τοπική αρμοδιότητα σε όλη την Περιφέρεια Θεσσαλίας </b><br>     🏢 Κτηνιατρικό Γραφείο Λάρισας<br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_e3d367762881f1f837f1e80800363e83.setContent(html_3c38cb79d8bdcd33333e891b48ab0f75);
+            
+        
+
+        circle_marker_4918ff957cef1829ed95f6597b1f58cd.bindPopup(popup_e3d367762881f1f837f1e80800363e83)
+        ;
+
+        
+    
+    
+            var circle_marker_f454e4721cbb0fe7cb3fb92b5b578d31 = L.circleMarker(
+                [39.8038097, 22.4916561],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_fcb19ba215211cd36b0ea7d48fcbedde = L.circleMarker(
+                [39.8038097, 22.4916561],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_65ebbadf443223d521c6e6a526bfc8da = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b796c8a2d8f5f7ba472b5c72f659e838 = $(`<div id="html_b796c8a2d8f5f7ba472b5c72f659e838" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Κτηνιατρικής Περιφέρειας Θεσσαλίας, με έδρα τη Λάρισα και τοπική αρμοδιότητα σε όλη την Περιφέρεια Θεσσαλίας </b><br>     🏢 Κτηνιατρικό Γραφείο Μακρυχωρίου<br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_65ebbadf443223d521c6e6a526bfc8da.setContent(html_b796c8a2d8f5f7ba472b5c72f659e838);
+            
+        
+
+        circle_marker_fcb19ba215211cd36b0ea7d48fcbedde.bindPopup(popup_65ebbadf443223d521c6e6a526bfc8da)
+        ;
+
+        
+    
+    
+            var circle_marker_66971a283e3cea22e73f2adaed35123e = L.circleMarker(
+                [39.7388604, 22.2882216],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_ec34eb6ea60390ed772b03cbc3d548ee = L.circleMarker(
+                [39.7388604, 22.2882216],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_9e7e224c1d135d041a8191ed60f09a69 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d30cb8f6e19618ce10e4c811fb175e6f = $(`<div id="html_d30cb8f6e19618ce10e4c811fb175e6f" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Κτηνιατρικής Περιφέρειας Θεσσαλίας, με έδρα τη Λάρισα και τοπική αρμοδιότητα σε όλη την Περιφέρεια Θεσσαλίας </b><br>     🏢 Κτηνιατρικό Γραφείο Τυρνάβου<br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_9e7e224c1d135d041a8191ed60f09a69.setContent(html_d30cb8f6e19618ce10e4c811fb175e6f);
+            
+        
+
+        circle_marker_ec34eb6ea60390ed772b03cbc3d548ee.bindPopup(popup_9e7e224c1d135d041a8191ed60f09a69)
+        ;
+
+        
+    
+    
+            var circle_marker_892c66193b47cf512fd7954b1ecb4bc6 = L.circleMarker(
+                [39.8951530670595, 22.1868794238016],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_6e8c8851e96498251ce18a3eaea86459 = L.circleMarker(
+                [39.8951530670595, 22.1868794238016],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_980ff11f9a82d430b6fe18077ec33452 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f925bf7e70723275b33582983052985b = $(`<div id="html_f925bf7e70723275b33582983052985b" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Κτηνιατρικής Περιφέρειας Θεσσαλίας, με έδρα τη Λάρισα και τοπική αρμοδιότητα σε όλη την Περιφέρεια Θεσσαλίας </b><br>     🏢 Κτηνιατρικό Γραφείο Ελασσόνας<br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_980ff11f9a82d430b6fe18077ec33452.setContent(html_f925bf7e70723275b33582983052985b);
+            
+        
+
+        circle_marker_6e8c8851e96498251ce18a3eaea86459.bindPopup(popup_980ff11f9a82d430b6fe18077ec33452)
+        ;
+
+        
+    
+    
+            var circle_marker_a7f910872fcd7a3fc33f177479d3a33c = L.circleMarker(
+                [39.980098354569, 22.190752719739],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_839b9e401ebd9f32d615a123fa943dbb = L.circleMarker(
+                [39.980098354569, 22.190752719739],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_562eebdc2181bd7877fb8ce5b960387e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9b7598405cdf4cd75bb70b9a79008ab7 = $(`<div id="html_9b7598405cdf4cd75bb70b9a79008ab7" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Κτηνιατρικής Περιφέρειας Θεσσαλίας, με έδρα τη Λάρισα και τοπική αρμοδιότητα σε όλη την Περιφέρεια Θεσσαλίας </b><br>     🏢 Κτηνιατρικό Γραφείο Καλλιθέας<br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_562eebdc2181bd7877fb8ce5b960387e.setContent(html_9b7598405cdf4cd75bb70b9a79008ab7);
+            
+        
+
+        circle_marker_839b9e401ebd9f32d615a123fa943dbb.bindPopup(popup_562eebdc2181bd7877fb8ce5b960387e)
+        ;
+
+        
+    
+    
+            var circle_marker_777147deb75c8bd3bfb8bff096279c63 = L.circleMarker(
+                [39.748497471002, 22.1035746012486],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_6ca8f3cd9975581211ff8267294c8b60 = L.circleMarker(
+                [39.748497471002, 22.1035746012486],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_8dc2659a65d50663718ba655f72c0ee3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b92e5ce9e4e590da8bf99e30a4740b73 = $(`<div id="html_b92e5ce9e4e590da8bf99e30a4740b73" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Κτηνιατρικής Περιφέρειας Θεσσαλίας, με έδρα τη Λάρισα και τοπική αρμοδιότητα σε όλη την Περιφέρεια Θεσσαλίας </b><br>     🏢 Κτηνιατρικό Γραφείο Μεσοχωρίου<br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_8dc2659a65d50663718ba655f72c0ee3.setContent(html_b92e5ce9e4e590da8bf99e30a4740b73);
+            
+        
+
+        circle_marker_6ca8f3cd9975581211ff8267294c8b60.bindPopup(popup_8dc2659a65d50663718ba655f72c0ee3)
+        ;
+
+        
+    
+    
+            var circle_marker_f7bd73fc9c4b924253af64f372b488f0 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_1178a4f05c038eef896ed33820f458b2 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_3408be73a1f3798328e617e6d180c9b8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_88c8614068fe48778e065271b540542f = $(`<div id="html_88c8614068fe48778e065271b540542f" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Κτηνιατρικής Περιφέρειας Θεσσαλίας, με έδρα τη Λάρισα και τοπική αρμοδιότητα σε όλη την Περιφέρεια Θεσσαλίας </b><br>     🏢 Γραφείο Γραμματειακής Υποστήριξης<br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_3408be73a1f3798328e617e6d180c9b8.setContent(html_88c8614068fe48778e065271b540542f);
+            
+        
+
+        circle_marker_1178a4f05c038eef896ed33820f458b2.bindPopup(popup_3408be73a1f3798328e617e6d180c9b8)
+        ;
+
+        
+    
+    
+            var circle_marker_53cb900d4832280bd7e7c8bb58caeb28 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 13.5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_93718da75597062f5b897c89a9570612 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_5e12778cd29272780dee4cf2e2f440c8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fd807b5453315c650278a7d4d68a9c4b = $(`<div id="html_fd807b5453315c650278a7d4d68a9c4b" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Πολιτικής Γης, με έδρα τη Λάρισα και τοπική αρμοδιότητα σε όλη την Περιφέρεια Θεσσαλίας </b><br>     🏢 Τμήμα Διαχείρισης Ακινήτων, με έδρα τη Λάρισα και τοπική αρμοδιότητα στην Π.Ε. Λάρισας και σε όλη την Περιφέρεια <br>     👥 3 υπάλληλοι     <hr>     • Παπαθανασίου Κωνσταντίνα Αναπλ. Προϊστ. Δ/νσης 2413511266<br>•  Μπαμπλέκης Κωνσταντίνος 2413511267<br>•  Νασιάκου Μαρίνα 2413511269<br></div></div>`)[0];
+                popup_5e12778cd29272780dee4cf2e2f440c8.setContent(html_fd807b5453315c650278a7d4d68a9c4b);
+            
+        
+
+        circle_marker_93718da75597062f5b897c89a9570612.bindPopup(popup_5e12778cd29272780dee4cf2e2f440c8)
+        ;
+
+        
+    
+    
+            var circle_marker_7f013318e4ea6d957a1f618e6e74daa6 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 12.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_4c5be942b56f81342166ce9d22922c61 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_c3e84e67c034e5ed1a5746f319f34bbd = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cbc1487e8406e198b2a415ff44c9cfda = $(`<div id="html_cbc1487e8406e198b2a415ff44c9cfda" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Πολιτικής Γης, με έδρα τη Λάρισα και τοπική αρμοδιότητα σε όλη την Περιφέρεια Θεσσαλίας </b><br>     🏢 Τμήμα Τοπογραφίας, με έδρα τη Λάρισα και τοπική αρμοδιότητα στην Π.Ε. Λάρισας και σε όλη την Περιφέρεια<br>     👥 2 υπάλληλοι     <hr>     • Τσιτσιούμης Βησσαρίων Αναπλ. Προϊστ. Τμήμ. 2413511262<br>•  Μπουλμπασά Νικολέττα 2413511263<br></div></div>`)[0];
+                popup_c3e84e67c034e5ed1a5746f319f34bbd.setContent(html_cbc1487e8406e198b2a415ff44c9cfda);
+            
+        
+
+        circle_marker_4c5be942b56f81342166ce9d22922c61.bindPopup(popup_c3e84e67c034e5ed1a5746f319f34bbd)
+        ;
+
+        
+    
+    
+            var circle_marker_5709b3d84bb5b00dd92fa9412035b35c = L.circleMarker(
+                [39.3660991921777, 22.9509096868831],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 15.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_3847864d6614da379f038aa1fe54ad68 = L.circleMarker(
+                [39.3660991921777, 22.9509096868831],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_3a7e903d166496d53d4e04de3dd33142 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6c156cca694a655deda156b6c419d2d2 = $(`<div id="html_6c156cca694a655deda156b6c419d2d2" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Πολιτικής Γης, με έδρα τη Λάρισα και τοπική αρμοδιότητα σε όλη την Περιφέρεια Θεσσαλίας </b><br>     🏢 Τμήμα Τοπογραφίας και Διαχείρισης Ακινήτων Π.Ε. Μαγνησίας και Σποράδων, με έδρα τον Βόλο και τοπική αρμοδιότητα στην Π.Ε. Μαγνησίας και Σποράδων<br>     👥 4 υπάλληλοι     <hr>     •  Δεμιρίδη Ελισσάβετ Αναπλ. Προϊστ. Τμήμ. 2421352727<br>•  Γκαμπλιά Παρασκευή 2421352436<br>•  Κραβαρίτης Χαράλαμπος 2421352422<br>•  Λιώτη Μαρίνα 2421352417<br></div></div>`)[0];
+                popup_3a7e903d166496d53d4e04de3dd33142.setContent(html_6c156cca694a655deda156b6c419d2d2);
+            
+        
+
+        circle_marker_3847864d6614da379f038aa1fe54ad68.bindPopup(popup_3a7e903d166496d53d4e04de3dd33142)
+        ;
+
+        
+    
+    
+            var circle_marker_1a43a94c04695c71397ac9c274559d27 = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 13.5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_2e583f90ea26281b763e4f347ca493b3 = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_0ba119452bfccfde7f3c48b99a0939fb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7f818b90847409029e9a57eae66cff63 = $(`<div id="html_7f818b90847409029e9a57eae66cff63" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Πολιτικής Γης, με έδρα τη Λάρισα και τοπική αρμοδιότητα σε όλη την Περιφέρεια Θεσσαλίας </b><br>     🏢 Τμήμα Τοπογραφίας και Διαχείρισης Ακινήτων Π.Ε. Τρικάλων, με έδρα τα Τρίκαλα και τοπική αρμοδιότητα στην Π.Ε. Τρικάλων<br>     👥 3 υπάλληλοι     <hr>     • Νούσιας Γεώργιος Αναπλ. Προϊστ. Τμήμ. 2431351639<br>•  Γκουγκουστάμου Θωμαή 2431351639<br>•  Τάσιος Νικόλαος 2431351637<br></div></div>`)[0];
+                popup_0ba119452bfccfde7f3c48b99a0939fb.setContent(html_7f818b90847409029e9a57eae66cff63);
+            
+        
+
+        circle_marker_2e583f90ea26281b763e4f347ca493b3.bindPopup(popup_0ba119452bfccfde7f3c48b99a0939fb)
+        ;
+
+        
+    
+    
+            var circle_marker_347cd09d1957d184b465582956991b92 = L.circleMarker(
+                [39.3627463951161, 21.923164912171],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 13.5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_53a640609840a89066d91d0e7639b278 = L.circleMarker(
+                [39.3627463951161, 21.923164912171],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_2430d112de9f8e300428ecd8bef16298 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_71d822a515db6630320c122e21545bd8 = $(`<div id="html_71d822a515db6630320c122e21545bd8" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Πολιτικής Γης, με έδρα τη Λάρισα και τοπική αρμοδιότητα σε όλη την Περιφέρεια Θεσσαλίας </b><br>     🏢 ε. Τμήμα Τοπογραφίας και Διαχείρισης Ακινήτων Π.Ε. Καρδίτσας, με έδρα την Καρδίτσα και τοπική αρμοδιότητα στην Π.Ε. Καρδίτσας<br>     👥 3 υπάλληλοι     <hr>     •  Αθάνατου Σταυρούλα Προϊστάμενος Τμήμ. 2441355211<br>•  Πατούνη Ελένη 2441355214<br>•  Τάντου Μαρία-Σωτηρία 2441355239<br></div></div>`)[0];
+                popup_2430d112de9f8e300428ecd8bef16298.setContent(html_71d822a515db6630320c122e21545bd8);
+            
+        
+
+        circle_marker_53a640609840a89066d91d0e7639b278.bindPopup(popup_2430d112de9f8e300428ecd8bef16298)
+        ;
+
+        
+    
+    
+            var circle_marker_381868e5fa6af3f6220971bd488da806 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_57030fb0efde8a27f7e3c30de9ad97c6 = L.circleMarker(
+                [39.6124915641884, 22.428291509226],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_294c47aeec6dac05eaeacf9254f29a11 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1ed8b8d7a79d129d30869d8191f7a558 = $(`<div id="html_1ed8b8d7a79d129d30869d8191f7a558" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Διεύθυνση Πολιτικής Γης, με έδρα τη Λάρισα και τοπική αρμοδιότητα σε όλη την Περιφέρεια Θεσσαλίας </b><br>     🏢 Γραφείο Γραμματειακής Υποστήριξης<br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_294c47aeec6dac05eaeacf9254f29a11.setContent(html_1ed8b8d7a79d129d30869d8191f7a558);
+            
+        
+
+        circle_marker_57030fb0efde8a27f7e3c30de9ad97c6.bindPopup(popup_294c47aeec6dac05eaeacf9254f29a11)
+        ;
+
+        
+    
+    
+            var circle_marker_72318917f6b16ce1911d4dee7b85d957 = L.circleMarker(
+                [39.3627463951161, 21.923164912171],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 10.5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_bc600920287a04c6cb47b37e3a4564d6 = L.circleMarker(
+                [39.3627463951161, 21.923164912171],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_18bdc7da5e91e81898dcccd8d260e598 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b5b4e9e0af3e23d26b7b8c4da725501c = $(`<div id="html_b5b4e9e0af3e23d26b7b8c4da725501c" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Υποδιεύθυνση Κτηνιατρικής Π.Ε. Καρδίτσας </b><br>     🏢 Υποδιεύθυνση Κτηνιατρικής Π.Ε. Καρδίτσας <br>     👥 1 υπάλληλοι     <hr>     • Ασλανίδου Σεβαστή 2441554301 Προϊστάμενος Δ/νσης<br></div></div>`)[0];
+                popup_18bdc7da5e91e81898dcccd8d260e598.setContent(html_b5b4e9e0af3e23d26b7b8c4da725501c);
+            
+        
+
+        circle_marker_bc600920287a04c6cb47b37e3a4564d6.bindPopup(popup_18bdc7da5e91e81898dcccd8d260e598)
+        ;
+
+        
+    
+    
+            var circle_marker_c767709d48cd318879967d39164278a4 = L.circleMarker(
+                [39.3627463951161, 21.923164912171],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 13.5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_34651127518a5a5af24fd78f8e9c2646 = L.circleMarker(
+                [39.3627463951161, 21.923164912171],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_8fdf6c8bd574046013937dbf6f99b201 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_112e11109a4ded86ecd38253040a0c4f = $(`<div id="html_112e11109a4ded86ecd38253040a0c4f" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Υποδιεύθυνση Κτηνιατρικής Π.Ε. Καρδίτσας </b><br>     🏢 Τμήμα Υγείας των Ζώων<br>     👥 3 υπάλληλοι     <hr>     •  Μπουλουξή Ελένη Προϊστάμενος Τμήμ. 2441554299<br>•  Κονσταντίν Βικτόρια 2441554309<br>•  Στατήρας Στυλιανός 2441554314<br></div></div>`)[0];
+                popup_8fdf6c8bd574046013937dbf6f99b201.setContent(html_112e11109a4ded86ecd38253040a0c4f);
+            
+        
+
+        circle_marker_34651127518a5a5af24fd78f8e9c2646.bindPopup(popup_8fdf6c8bd574046013937dbf6f99b201)
+        ;
+
+        
+    
+    
+            var circle_marker_de18615bdcd14cabba1a1e3dcabc939a = L.circleMarker(
+                [39.3627463951161, 21.923164912171],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 13.5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_dbc6eb9e2c61f825c8f5c17d142cfca8 = L.circleMarker(
+                [39.3627463951161, 21.923164912171],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_dbfa5054419049158167b1aa6994ede1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bcfc5d72f1b3b7818e2fb059f4e31385 = $(`<div id="html_bcfc5d72f1b3b7818e2fb059f4e31385" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Υποδιεύθυνση Κτηνιατρικής Π.Ε. Καρδίτσας </b><br>     🏢 Τμήμα Κτηνιατρικής Δημόσιας Υγείας <br>     👥 3 υπάλληλοι     <hr>     • Φλώρου Μαριάννα Προϊστάμενος Τμήμ. 2441554305<br>•  Βογιατζής Χρήστος 2441554304<br>•  Μητσιάκη Μαγδαληνή 2441554303<br></div></div>`)[0];
+                popup_dbfa5054419049158167b1aa6994ede1.setContent(html_bcfc5d72f1b3b7818e2fb059f4e31385);
+            
+        
+
+        circle_marker_dbc6eb9e2c61f825c8f5c17d142cfca8.bindPopup(popup_dbfa5054419049158167b1aa6994ede1)
+        ;
+
+        
+    
+    
+            var circle_marker_12dae92e7b7d04a3f283548f1f3a34e4 = L.circleMarker(
+                [39.3627463951161, 21.923164912171],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#f39c12", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 15.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_8916054fb0223bb1a810e2be382711df = L.circleMarker(
+                [39.3627463951161, 21.923164912171],
+                {"bubblingMouseEvents": true, "color": "#f39c12", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f39c12", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_b0155dcefb4d70abbee78ac1b36042cc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d6ba8675baa26d6b299189627385ade3 = $(`<div id="html_d6ba8675baa26d6b299189627385ade3" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Υποδιεύθυνση Κτηνιατρικής Π.Ε. Καρδίτσας </b><br>     🏢 Τμήμα Προστασίας Ζώων, Φαρμάκων&Κτηνιατρικών Εφαρμογών<br>     👥 4 υπάλληλοι     <hr>     •  Νταντάμη Μαρία 2441023980<br>•  Παπαγεωργίου Γεώργιος 2441554308<br>•  Σακκά Ελευθερία 2441023980<br>•  Χαλβατζή Σοφία 2441554310<br></div></div>`)[0];
+                popup_b0155dcefb4d70abbee78ac1b36042cc.setContent(html_d6ba8675baa26d6b299189627385ade3);
+            
+        
+
+        circle_marker_8916054fb0223bb1a810e2be382711df.bindPopup(popup_b0155dcefb4d70abbee78ac1b36042cc)
+        ;
+
+        
+    
+    
+            var circle_marker_72eb999664e0360cad53dcd5778624c9 = L.circleMarker(
+                [39.3627463951161, 21.923164912171],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_de095c09ab7dffa8c6d2107192da5d15 = L.circleMarker(
+                [39.3627463951161, 21.923164912171],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_4c4979f58acf7a7bbed63d02ce87f854 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_55638824c552a8ed311390d6b6720842 = $(`<div id="html_55638824c552a8ed311390d6b6720842" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Υποδιεύθυνση Κτηνιατρικής Π.Ε. Καρδίτσας </b><br>     🏢 Κτηνιατρικό Γραφείο Καρδίτσας<br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_4c4979f58acf7a7bbed63d02ce87f854.setContent(html_55638824c552a8ed311390d6b6720842);
+            
+        
+
+        circle_marker_de095c09ab7dffa8c6d2107192da5d15.bindPopup(popup_4c4979f58acf7a7bbed63d02ce87f854)
+        ;
+
+        
+    
+    
+            var circle_marker_551caf5a639836aa3488736d346a2e8e = L.circleMarker(
+                [39.4285161682134, 21.6632776191757],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_77999b4abd5c3820a920ac697f1bc6cb = L.circleMarker(
+                [39.4285161682134, 21.6632776191757],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_71f3fbd2bb1e81c8b9598f10e3cf6a82 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1a862dac6badfcbbbb2079f6a5730455 = $(`<div id="html_1a862dac6badfcbbbb2079f6a5730455" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Υποδιεύθυνση Κτηνιατρικής Π.Ε. Καρδίτσας </b><br>     🏢 Κτηνιατρικό Γραφείο Μουζακίου<br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_71f3fbd2bb1e81c8b9598f10e3cf6a82.setContent(html_1a862dac6badfcbbbb2079f6a5730455);
+            
+        
+
+        circle_marker_77999b4abd5c3820a920ac697f1bc6cb.bindPopup(popup_71f3fbd2bb1e81c8b9598f10e3cf6a82)
+        ;
+
+        
+    
+    
+            var circle_marker_eaa4319f8f45b101f0165517acc638a1 = L.circleMarker(
+                [39.4662807708738, 22.0805016254293],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_8e8ebebe173f1cfd48c4a1f4992fd5bc = L.circleMarker(
+                [39.4662807708738, 22.0805016254293],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_4a7b816f096ee8aa41bc9a142a1cfd9a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_401320c533dff263eec24f0aa8fbb454 = $(`<div id="html_401320c533dff263eec24f0aa8fbb454" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Υποδιεύθυνση Κτηνιατρικής Π.Ε. Καρδίτσας </b><br>     🏢 Κτηνιατρικό Γραφείο Παλαμά<br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_4a7b816f096ee8aa41bc9a142a1cfd9a.setContent(html_401320c533dff263eec24f0aa8fbb454);
+            
+        
+
+        circle_marker_8e8ebebe173f1cfd48c4a1f4992fd5bc.bindPopup(popup_4a7b816f096ee8aa41bc9a142a1cfd9a)
+        ;
+
+        
+    
+    
+            var circle_marker_52702329a103a91b7e0f7706e6f4eee5 = L.circleMarker(
+                [39.3338780887, 22.0944009038],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_df107127c2fc94a68b05fbab209ed963 = L.circleMarker(
+                [39.3338780887, 22.0944009038],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_4acc12799f5e617e1e317df316bd0cd3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ed40be1a4d6da6dcbbec54c56e49b51a = $(`<div id="html_ed40be1a4d6da6dcbbec54c56e49b51a" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Υποδιεύθυνση Κτηνιατρικής Π.Ε. Καρδίτσας </b><br>     🏢 Κτηνιατρικό Γραφείο Σοφάδων<br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_4acc12799f5e617e1e317df316bd0cd3.setContent(html_ed40be1a4d6da6dcbbec54c56e49b51a);
+            
+        
+
+        circle_marker_df107127c2fc94a68b05fbab209ed963.bindPopup(popup_4acc12799f5e617e1e317df316bd0cd3)
+        ;
+
+        
+    
+    
+            var circle_marker_c22b32992856cb8e6c45a9f9f6c3c342 = L.circleMarker(
+                [39.3660991921777, 22.9509096868831],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 10.5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_8ae6ecbbae97fbb394be9c075216c9ac = L.circleMarker(
+                [39.3660991921777, 22.9509096868831],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_bacc42ef2072c5426f774e4837ca95b1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a6c02fb948c8005954feda51f32a6ceb = $(`<div id="html_a6c02fb948c8005954feda51f32a6ceb" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Υποδιεύθυνση Κτηνιατρικής Π.Ε. Μαγνησίας & Σποράδων </b><br>     🏢 Τμήμα Υγείας των Ζώων<br>     👥 1 υπάλληλοι     <hr>     •  Ψύλλη Ελένη Προϊστάμενος Δ/νσης 2421355317<br></div></div>`)[0];
+                popup_bacc42ef2072c5426f774e4837ca95b1.setContent(html_a6c02fb948c8005954feda51f32a6ceb);
+            
+        
+
+        circle_marker_8ae6ecbbae97fbb394be9c075216c9ac.bindPopup(popup_bacc42ef2072c5426f774e4837ca95b1)
+        ;
+
+        
+    
+    
+            var circle_marker_54ad49fede5e4761e393c13fa3e0bbbc = L.circleMarker(
+                [39.3660991921777, 22.9509096868831],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 10.5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_7078713960f64bd24f1070661a40f9cd = L.circleMarker(
+                [39.3660991921777, 22.9509096868831],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_e284ee95dc4aeaae2fe10481dfbc7878 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6d9f3d5f15a16da16784ba1f911e4e48 = $(`<div id="html_6d9f3d5f15a16da16784ba1f911e4e48" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Υποδιεύθυνση Κτηνιατρικής Π.Ε. Μαγνησίας & Σποράδων </b><br>     🏢 Τμήμα Κτηνιατρικής Δημόσιας Υγείας <br>     👥 1 υπάλληλοι     <hr>     • Λυσιόβα Ευφροσύνη Προϊστάμενος Τμήμ. 2421355311<br></div></div>`)[0];
+                popup_e284ee95dc4aeaae2fe10481dfbc7878.setContent(html_6d9f3d5f15a16da16784ba1f911e4e48);
+            
+        
+
+        circle_marker_7078713960f64bd24f1070661a40f9cd.bindPopup(popup_e284ee95dc4aeaae2fe10481dfbc7878)
+        ;
+
+        
+    
+    
+            var circle_marker_d12204ca3b1a6d05d5d3037b21137af2 = L.circleMarker(
+                [39.3660991921777, 22.9509096868831],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_36d74c9fe4553707ef0fe734e0e6306a = L.circleMarker(
+                [39.3660991921777, 22.9509096868831],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_81e7d485bec6c881d4cb7a1b94cf5049 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_edd6a4a9e52fe5f5e78c5389b1d91391 = $(`<div id="html_edd6a4a9e52fe5f5e78c5389b1d91391" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Υποδιεύθυνση Κτηνιατρικής Π.Ε. Μαγνησίας & Σποράδων </b><br>     🏢 Τμήμα Προστασίας Ζώων, Φαρμάκων και Κτηνιατρικών Εφαρμογών<br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_81e7d485bec6c881d4cb7a1b94cf5049.setContent(html_edd6a4a9e52fe5f5e78c5389b1d91391);
+            
+        
+
+        circle_marker_36d74c9fe4553707ef0fe734e0e6306a.bindPopup(popup_81e7d485bec6c881d4cb7a1b94cf5049)
+        ;
+
+        
+    
+    
+            var circle_marker_240da9166c0190be4274e7bd70905abb = L.circleMarker(
+                [39.183045893508, 22.75925684784064],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_923d25e3c1cba8f06fc561a233167ffd = L.circleMarker(
+                [39.183045893508, 22.75925684784064],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_8abcdcaeb3aea71d24f7f05e36866fc2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d45eac5bbab1675417adffd980d8af9b = $(`<div id="html_d45eac5bbab1675417adffd980d8af9b" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Υποδιεύθυνση Κτηνιατρικής Π.Ε. Μαγνησίας & Σποράδων </b><br>     🏢 Κτηνιατρικό Γραφείο Αλμυρού<br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_8abcdcaeb3aea71d24f7f05e36866fc2.setContent(html_d45eac5bbab1675417adffd980d8af9b);
+            
+        
+
+        circle_marker_923d25e3c1cba8f06fc561a233167ffd.bindPopup(popup_8abcdcaeb3aea71d24f7f05e36866fc2)
+        ;
+
+        
+    
+    
+            var circle_marker_5036cee2dab5cc92d1b2a78fb83a7f81 = L.circleMarker(
+                [39.3796648329, 22.7419802262],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_db95d0a7832d2772cb083658656dc36f = L.circleMarker(
+                [39.3796648329, 22.7419802262],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_d0df2c16327c4fdee5c902cb8dbb55f1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0350b2e3c1da41ac18a65445b92770b4 = $(`<div id="html_0350b2e3c1da41ac18a65445b92770b4" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Υποδιεύθυνση Κτηνιατρικής Π.Ε. Μαγνησίας & Σποράδων </b><br>     🏢 Κτηνιατρικό Γραφείο Βελεστίνου<br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_d0df2c16327c4fdee5c902cb8dbb55f1.setContent(html_0350b2e3c1da41ac18a65445b92770b4);
+            
+        
+
+        circle_marker_db95d0a7832d2772cb083658656dc36f.bindPopup(popup_d0df2c16327c4fdee5c902cb8dbb55f1)
+        ;
+
+        
+    
+    
+            var circle_marker_15117ff5f9ce60af2548fd26e2ae07b3 = L.circleMarker(
+                [39.3660991921777, 22.9509096868831],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_32229e8f8837913251bccd4453e2aff8 = L.circleMarker(
+                [39.3660991921777, 22.9509096868831],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_abe5bc5ff7fd14155a1d6f6a2f7c8a82 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8b915e7960ebe9fa129225ac1830beed = $(`<div id="html_8b915e7960ebe9fa129225ac1830beed" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Υποδιεύθυνση Κτηνιατρικής Π.Ε. Μαγνησίας & Σποράδων </b><br>     🏢 Κτηνιατρικό Γραφείο Βόλου<br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_abe5bc5ff7fd14155a1d6f6a2f7c8a82.setContent(html_8b915e7960ebe9fa129225ac1830beed);
+            
+        
+
+        circle_marker_32229e8f8837913251bccd4453e2aff8.bindPopup(popup_abe5bc5ff7fd14155a1d6f6a2f7c8a82)
+        ;
+
+        
+    
+    
+            var circle_marker_539efa2ff76109e2d38161c2b0c014c6 = L.circleMarker(
+                [39.1189291856, 23.7247776992],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_0d560befc773cefb5e4bebe856738e16 = L.circleMarker(
+                [39.1189291856, 23.7247776992],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_92a04e28ae88016b9ef72525a3fcb05c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a34c12bfe8de617cd73232ca5c53cee0 = $(`<div id="html_a34c12bfe8de617cd73232ca5c53cee0" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Υποδιεύθυνση Κτηνιατρικής Π.Ε. Μαγνησίας & Σποράδων </b><br>     🏢 Κτηνιατρικό Γραφείο Σποράδων<br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_92a04e28ae88016b9ef72525a3fcb05c.setContent(html_a34c12bfe8de617cd73232ca5c53cee0);
+            
+        
+
+        circle_marker_0d560befc773cefb5e4bebe856738e16.bindPopup(popup_92a04e28ae88016b9ef72525a3fcb05c)
+        ;
+
+        
+    
+    
+            var circle_marker_aec658e4351a9d82af7dd04ae19c279e = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 12.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_1d714d0ad2a17f105786e9d2c7cb6f4b = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_4a0c1adc051de938be9c2eaacc5b1ebf = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0623db506ca5763f8bb6a36e8d45edac = $(`<div id="html_0623db506ca5763f8bb6a36e8d45edac" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Υποδιεύθυνση Κτηνιατρικής Π.Ε. Τρικάλων </b><br>     🏢 Τμήμα Υγείας των Ζώων<br>     👥 2 υπάλληλοι     <hr>     •  Λούτα Αικατερίνη 2434022239<br>•  Πασχάλη Ελένη 2431073591<br></div></div>`)[0];
+                popup_4a0c1adc051de938be9c2eaacc5b1ebf.setContent(html_0623db506ca5763f8bb6a36e8d45edac);
+            
+        
+
+        circle_marker_1d714d0ad2a17f105786e9d2c7cb6f4b.bindPopup(popup_4a0c1adc051de938be9c2eaacc5b1ebf)
+        ;
+
+        
+    
+    
+            var circle_marker_b89fa7a63d062ab798254e53a4f10ff3 = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 10.5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_40f5aa547e10c27406bb43b22bc3ecae = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_e04305fe3a1e9daf563f1b6770386d00 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5be1ceefc25ca7e31271e2bceec1e945 = $(`<div id="html_5be1ceefc25ca7e31271e2bceec1e945" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Υποδιεύθυνση Κτηνιατρικής Π.Ε. Τρικάλων </b><br>     🏢 Τμήμα Κτηνιατρικής Δημόσιας Υγείας <br>     👥 1 υπάλληλοι     <hr>     • Αμπελουργός Δημήτριος Προϊστάμενος Τμήμ. 2431073591<br></div></div>`)[0];
+                popup_e04305fe3a1e9daf563f1b6770386d00.setContent(html_5be1ceefc25ca7e31271e2bceec1e945);
+            
+        
+
+        circle_marker_40f5aa547e10c27406bb43b22bc3ecae.bindPopup(popup_e04305fe3a1e9daf563f1b6770386d00)
+        ;
+
+        
+    
+    
+            var circle_marker_dee1cc44336ccc2fb27654b4f37b576a = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 12.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_50bc21fddeed4cddc8265a188e8782df = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_53216ee1d7381898c6a67fdc1a58a07a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d01dc2ca2cf5471495dac0b2c9c21485 = $(`<div id="html_d01dc2ca2cf5471495dac0b2c9c21485" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Υποδιεύθυνση Κτηνιατρικής Π.Ε. Τρικάλων </b><br>     🏢 Τμήμα Προστασίας Ζώων, Φαρμάκων και Κτηνιατρικών Εφαρμογών<br>     👥 2 υπάλληλοι     <hr>     • Σταμπέρνας Στέφανος Προϊστάμενος Τμήμ. 2431073591<br>•  Κουτσονικόλας Κωνσταντίνος 2431073591<br></div></div>`)[0];
+                popup_53216ee1d7381898c6a67fdc1a58a07a.setContent(html_d01dc2ca2cf5471495dac0b2c9c21485);
+            
+        
+
+        circle_marker_50bc21fddeed4cddc8265a188e8782df.bindPopup(popup_53216ee1d7381898c6a67fdc1a58a07a)
+        ;
+
+        
+    
+    
+            var circle_marker_4f0f788f4b7418f9023db3228a6cf67a = L.circleMarker(
+                [39.7062240232181, 21.6268969537288],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_c9bc64839d2cfaf60cf65bb1020ca8cd = L.circleMarker(
+                [39.7062240232181, 21.6268969537288],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_a298969095863f7d7a7ed298b72e85f0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d3ee6bb50a71f2d8b6b9a54dd90666b9 = $(`<div id="html_d3ee6bb50a71f2d8b6b9a54dd90666b9" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Υποδιεύθυνση Κτηνιατρικής Π.Ε. Τρικάλων </b><br>     🏢 Κτηνιατρικό Γραφείο Καλαμπάκας<br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_a298969095863f7d7a7ed298b72e85f0.setContent(html_d3ee6bb50a71f2d8b6b9a54dd90666b9);
+            
+        
+
+        circle_marker_c9bc64839d2cfaf60cf65bb1020ca8cd.bindPopup(popup_a298969095863f7d7a7ed298b72e85f0)
+        ;
+
+        
+    
+    
+            var circle_marker_8ac19f83bce23fe7819d79bbc6c6f88f = L.circleMarker(
+                [39.6076987296469, 21.9805726111022],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_916b79596f29a83fe1d0e198e5e386c4 = L.circleMarker(
+                [39.6076987296469, 21.9805726111022],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_8a531ac95d0933738177e6a37b221451 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2f81b481ed139e493600bc4030217e91 = $(`<div id="html_2f81b481ed139e493600bc4030217e91" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Υποδιεύθυνση Κτηνιατρικής Π.Ε. Τρικάλων </b><br>     🏢 Κτηνιατρικό Γραφείο Οιχαλίας<br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_8a531ac95d0933738177e6a37b221451.setContent(html_2f81b481ed139e493600bc4030217e91);
+            
+        
+
+        circle_marker_916b79596f29a83fe1d0e198e5e386c4.bindPopup(popup_8a531ac95d0933738177e6a37b221451)
+        ;
+
+        
+    
+    
+            var circle_marker_bff71599756861023879c9e622033fd0 = L.circleMarker(
+                [39.4716419498792, 21.6187355283247],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_04875229ae1d97d38246b34eaac14ce7 = L.circleMarker(
+                [39.4716419498792, 21.6187355283247],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_a31fe9ce9a32afb73caa67e2a792ac25 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ef73a2a111c6fe4f3bdd22cc555f7d56 = $(`<div id="html_ef73a2a111c6fe4f3bdd22cc555f7d56" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Υποδιεύθυνση Κτηνιατρικής Π.Ε. Τρικάλων </b><br>     🏢 Κτηνιατρικό Γραφείο Πύλης<br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_a31fe9ce9a32afb73caa67e2a792ac25.setContent(html_ef73a2a111c6fe4f3bdd22cc555f7d56);
+            
+        
+
+        circle_marker_04875229ae1d97d38246b34eaac14ce7.bindPopup(popup_a31fe9ce9a32afb73caa67e2a792ac25)
+        ;
+
+        
+    
+    
+            var circle_marker_ed4b0ade17c6cdb8edd8e875ca1bb967 = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.25, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+            var circle_marker_f37e711bf3b0d69ae4c9cead30dc11aa = L.circleMarker(
+                [39.5557283056856, 21.7670628953627],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ecc71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0e6ecad106f2d545ca93b5317e18bec8);
+        
+    
+        var popup_eff71dc6c826912b562932abeb1d5228 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_282097709253ce837263f7e561e23023 = $(`<div id="html_282097709253ce837263f7e561e23023" style="width: 100.0%; height: 100.0%;">     <div style="font-size:15px; line-height:1.5;">     <b>Υποδιεύθυνση Κτηνιατρικής Π.Ε. Τρικάλων </b><br>     🏢 Κτηνιατρικό Γραφείο Τρικάλων<br>     👥 0 υπάλληλοι     <hr>     </div></div>`)[0];
+                popup_eff71dc6c826912b562932abeb1d5228.setContent(html_282097709253ce837263f7e561e23023);
+            
+        
+
+        circle_marker_f37e711bf3b0d69ae4c9cead30dc11aa.bindPopup(popup_eff71dc6c826912b562932abeb1d5228)
+        ;
+
+        
+    
+    
+            marker_cluster_0e6ecad106f2d545ca93b5317e18bec8.addTo(map_ca5a44e867066322e6a1f9a346d6c694);
+        
+</script>
+</html>
